@@ -1,0 +1,12 @@
+Copyright Jose Garcia Torres. All rights reserved.
+
+This repository publishes project descriptions, a directory scaffold and links
+to the SEC Intelligence website. It does not include or license the commercial
+application source.
+
+A nonexclusive license to the supplied application source release is available
+for a one-time USD 3,000 per buyer at:
+https://sec.lionpridefinancial.com/project
+
+The applicable purchase terms are published at:
+https://sec.lionpridefinancial.com/project/license

@@ -1,0 +1,32 @@
+{
+  "name": "SEC Intelligence",
+  "author": "Jose Garcia Torres",
+  "repository_purpose": "Public architecture scaffold and purchase information",
+  "implementation_included": false,
+  "site": "https://sec.lionpridefinancial.com/",
+  "purchase_url": "https://sec.lionpridefinancial.com/project",
+  "license_url": "https://sec.lionpridefinancial.com/project/license",
+  "white_paper_url": "https://sec.lionpridefinancial.com/engineering",
+  "demo_url": "https://sec.lionpridefinancial.com/demo",
+  "source_inventory_url": "https://sec.lionpridefinancial.com/engineering/project-tree.json",
+  "offer": {
+    "currency": "USD",
+    "price": 3000,
+    "billing": "one_time_per_buyer",
+    "license": "nonexclusive_source_code",
+    "delivery": "Private source download after payment confirmation"
+  },
+  "public_research_access": "Free after a bot check",
+  "public_ai_prompt_submission": false,
+  "stack": ["Python", "Flask", "MariaDB", "FastAPI", "llama.cpp", "Linux"],
+  "layout": {
+    "sec_forms_search/db": "Database and schema responsibilities",
+    "sec_forms_search/ingest": "SEC integration and document processing",
+    "sec_forms_search/semantic": "Evidence, classification and validation",
+    "sec_forms_search/templates": "Research and project interfaces",
+    "inference": "Optional private model service",
+    "schemas": "Structured result contracts",
+    "tests": "Application verification",
+    "deploy": "Deployment responsibilities"
+  }
+}
